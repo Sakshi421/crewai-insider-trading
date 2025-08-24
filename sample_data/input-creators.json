@@ -1,0 +1,53 @@
+[
+  {
+    "companyName": "Apple Inc.",
+    "formType": "4",
+    "filedAt": "2025-08-23",
+    "reportingOwner": {
+      "reportingOwnerId": {
+        "rptOwnerName": "Tim Cook"
+      }
+    },
+    "transactions": [
+      {
+        "transactionCode": "P",
+        "transactionShares": {"value": 1000},
+        "transactionPrice": 150
+      }
+    ]
+  },
+  {
+    "companyName": "Microsoft Corp.",
+    "formType": "4",
+    "filedAt": "2025-08-22",
+    "reportingOwner": {
+      "reportingOwnerId": {
+        "rptOwnerName": "Satya Nadella"
+      }
+    },
+    "transactions": [
+      {
+        "transactionCode": "S",
+        "transactionShares": {"value": 500},
+        "transactionPrice": 300
+      }
+    ]
+  },
+  {
+    "companyName": "Tesla Inc.",
+    "formType": "4",
+    "filedAt": "2025-08-21",
+    "reportingOwner": {
+      "reportingOwnerId": {
+        "rptOwnerName": "Elon Musk"
+      }
+    },
+    "transactions": [
+      {
+        "transactionCode": "P",
+        "transactionShares": {"value": 200},
+        "transactionPrice": 700
+      }
+    ]
+  }
+]
